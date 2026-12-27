@@ -33,15 +33,23 @@
 		<link rel="apple-touch-icon" href="./images/icoCircle.png" />
 		<!-- иконка как у приложения -->
 
-		<link rel="stylesheet" href="./CSS-files/global.css"/>
-		<link rel="stylesheet" href="./CSS-files/header.css"/>
-		<link rel="stylesheet" href="./CSS-files/main.css"/>
-		<link rel="stylesheet" href="./CSS-files/modal.css"/>
-		<link rel="stylesheet" href="./CSS-files/roots.css"/>
+		<link rel="stylesheet" href="./CSS-files/global.css" />
+		<link rel="stylesheet" href="./CSS-files/header.css" />
+		<link rel="stylesheet" href="./CSS-files/main.css" />
+		<link rel="stylesheet" href="./CSS-files/modal.css" />
+		<link rel="stylesheet" href="./CSS-files/footer.css" />
+		<link rel="stylesheet" href="./CSS-files/medias.css" />
+		<link rel="stylesheet" href="./CSS-files/decoration.css">
+		<link rel="stylesheet" href="./CSS-files/roots.css" />
 	</head>
 
 	<body>
 		<svg xmlns="http://www.w3.org/2000/svg" class="icons visually-hidden">
+			<symbol id="github" viewBox="0 0 24 24">
+				<path
+					d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"
+				></path>
+			</symbol>
 			<symbol id="moon" viewBox="0 0 24 24">
 				<path d="M21 13A9.1 9.1 0 0 1 11 3a9 9 0 1 0 10 10Z" />
 			</symbol>
@@ -51,37 +59,23 @@
 					d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
 				/>
 			</symbol>
-			<symbol id="info" viewBox="0 0 24 24">
-				<circle cx="12" cy="12" r="9.25" />
-				<path d="M12 11v5m0-9v.15" stroke-width="2.3" />
-			</symbol>
-			<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
 			<symbol id="close" viewBox="0 0 24 24">
 				<path d="m6 6 12 12M6 18 18 6" />
 			</symbol>
 			<symbol id="bars" viewBox="0 0 24 24">
 				<path d="M3 6h18M3 12h18M3 18h18" />
 			</symbol>
-			<symbol id="cap" viewBox="0 0 24 24">
-				<path d="m1 9 11-5 11 5-11 5Zm4 2v5q7 6 14 0v-5m3-1v6" />
-			</symbol>
 			<symbol id="palette" viewBox="0 0 24 24">
 				<path
 					d="M13 21c-6 1-11-3.5-11-9a10 10 0 0 1 20 0c0 3-2 4-5 4h-2c-2 0 1 4-2 5Z"
 				/>
-				<g stroke-width="3"><path d="M6.5 12v.1M9 7.5v.1m5-1v.1m3.7 4v.1" /></g>
+				<g stroke-width="3">
+					<path d="M6.5 12v.1M9 7.5v.1m5-1v.1m3.7 4v.1" />
+				</g>
 			</symbol>
 			<symbol id="copy" viewBox="0 0 24 24">
 				<rect x="8" y="8" width="13" height="13" rx="3" />
 				<path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2" />
-			</symbol>
-			<symbol id="upload" viewBox="0 0 24 24">
-				<rect x="3" y="3" width="18" height="18" rx="3" />
-				<path d="m4 18 5-5 3 3 4-5 5 6" />
-				<circle cx="8.5" cy="8.5" r="1.5" />
-			</symbol>
-			<symbol id="check" viewBox="0 0 24 24">
-				<path d="m4 12 5 5L20 6" />
 			</symbol>
 		</svg>
 
@@ -103,7 +97,10 @@
 							<a href="#how-better">Советы</a>
 						</ul>
 						<ul>
-							<a href="">Примеры</a>
+							<a href="#wheel">Цветовой круг</a>
+						</ul>
+						<ul>
+							<a href="#finally">Выводы</a>
 						</ul>
 					</li>
 				</nav>
@@ -260,7 +257,7 @@
 							</div>
 						</div>
 						<p class="note">
-							В долгосрочной перспективе голоса разделились поровну..
+							В долгосрочной перспективе голоса разделились поровну.
 						</p>
 					</article>
 					<article class="block chartbox">
@@ -336,41 +333,129 @@
 			</section>
 
 			<!-- Подбор противоположного тона и реальная проверка контраста -->
-			<section class="wrap lab block" id="wheel" aria-labelledby="lab-title">
+			<section
+				class="wrap lab block scroll"
+				id="wheel"
+				aria-labelledby="lab-title"
+			>
 				<div class="lab-intro">
-					<span class="eyebrow"><svg class="icon"><use href="#palette"/></svg>Интерактив</span>
-					<h2 class="title-card-block">Цветовой круг</h2>
-					<p>Выберите цвет на круге или перетащите маркер. Второй маркер покажет противоположный оттенок.</p>
+					<span class="eyebrow"
+						><svg class="icon">
+							<use href="#palette" /></svg
+						>Интерактив</span
+					>
+					<h2 class="title-card-block card-title">Цветовой круг</h2>
+					<p>
+						Выберите цвет на круге или перетащите маркер. Второй маркер покажет
+						противоположный оттенок.
+					</p>
 				</div>
 				<div class="picker">
-					<div id="disc" role="slider" aria-label="Цветовой тон" aria-valuemin="0" aria-valuemax="359" aria-valuenow="230" aria-describedby="keys" tabindex="0">
+					<div
+						id="disc"
+						role="slider"
+						aria-label="Цветовой тон"
+						aria-valuemin="0"
+						aria-valuemax="359"
+						aria-valuenow="230"
+						aria-describedby="keys"
+						tabindex="0"
+					>
 						<canvas width="840" height="840" aria-hidden="true"></canvas>
-						<div class="axis"></div><i id="point-a"></i><i id="point-b"></i>
+						<div class="axis"></div>
+						<i id="point-a"></i><i id="point-b"></i>
 					</div>
-					<label class="lightness">Яркость <input id="brightness" type="range" min="0" max="100" value="96"><output for="brightness" id="value">96%</output></label>
+					<label class="lightness"
+						>Яркость
+						<input
+							id="brightness"
+							type="range"
+							min="0"
+							max="100"
+							value="96"
+						/><output for="brightness" id="value">96%</output></label
+					>
 				</div>
 				<div class="results">
 					<div class="pair">
-						<button class="sample button block" id="base" data-copy=""><i></i><span>Основной<strong></strong><small class="note"></small></span><svg class="icon"><use href="#copy"/></svg></button>
-						<button class="sample button block" id="opposite" data-copy=""><i></i><span>Комплементарный<strong></strong><small class="note"></small></span><svg class="icon"><use href="#copy"/></svg></button>
+						<button class="sample button block" id="base" data-copy="">
+							<i></i
+							><span>Основной<strong></strong><small class="note"></small></span
+							><svg class="copy-icon">
+								<use href="#copy" />
+							</svg>
+						</button>
+						<button class="sample button block" id="opposite" data-copy="">
+							<i></i
+							><span
+								>Комплементарный<strong></strong
+								><small class="note"></small></span
+							><svg class="copy-icon">
+								<use href="#copy" />
+							</svg>
+						</button>
 					</div>
 					<div class="test">
 						<div id="example" aria-hidden="true">Текст на слайде</div>
-						<div aria-live="polite" aria-atomic="true"><strong id="ratio"></strong><p id="verdict"></p></div>
+						<div aria-live="polite" aria-atomic="true">
+							<strong id="ratio"></strong>
+							<p id="verdict"></p>
+						</div>
 					</div>
-					<button class="inline button" id="fix" aria-pressed="false">Подобрать читаемый текст</button>
+					<button class="inline button" id="fix" aria-pressed="false">
+						Подобрать читаемый текст
+					</button>
+				</div>
+			</section>
+
+			<section id="finally" class="finally scroll">
+				<h2 class="card-title title-card-block">Выводы</h2>
+				<div class="block">
+					<p class="before">
+						Сначала проверьте, легко ли прочитать текст с последней парты. Затем
+						выделите цветом то, что ученики должны запомнить.
+					</p>
+					<ul class="finally-block">
+						<li class="block">
+							<p class="note">
+								<span style="font-weight: bolder">Для текста </span
+								>ориентируйтесь на контраст от 4,5:1. У противоположных оттенков
+								яркость может оказаться почти одинаковой.
+							</p>
+						</li>
+						<li class="block">
+							<p class="note">
+								<span style="font-weight: bolder">Для акцента </span>выберите
+								один цвет и закрепите за ним одну задачу. Например, выделяйте
+								новые термины синим и полужирным.
+							</p>
+						</li>
+						<li class="block">
+							<p class="note">
+								<span style="font-weight: bolder">Для доски </span>сравните оба
+								фона при обычном освещении класса. Проверьте блики с крайних
+								мест и настройте яркость экрана.
+							</p>
+						</li>
+					</ul>
 				</div>
 			</section>
 		</main>
 
 		<!-- подвал -->
-		<footer></footer>
+		<footer class="footer">
+			<a href="https://github.com/Gimeroska/test.git">
+				<svg class="icon github">
+					<use href="#github" />
+				</svg>
+			</a>
+		</footer>
 
 		<!-- диалоги(модальные окна) -->
 		<dialog id="about" class="modal block">
 			<button class="button close">
 				<svg class="icon">
-					<use href="#close"/>
+					<use href="#close" />
 				</svg>
 			</button>
 			<h2 id="about-title" class="about-title">О программе</h2>
@@ -381,14 +466,28 @@
 			</p>
 			<h3>Как работает круг</h3>
 			<p class="note modal-text">
-				Блок с палитрой цветов был сделан при помощи ИИ, ниже то, как он работает:
-
-				<p class="note modal-text">
-					Круг использует модель HSV. Противоположный тон отличается на 180°.
-					Насыщенность и яркость сохраняются. Контраст текста проверяется отдельно
-					по относительной яркости цветов.
-				</p>
+				Блок с палитрой цветов был сделан при помощи ИИ, ниже то, как он
+				работает:
 			</p>
+			<p class="note modal-text">
+				Круг использует модель HSV. Противоположный тон отличается на 180°.
+				Насыщенность и яркость сохраняются. Контраст текста проверяется отдельно
+				по относительной яркости цветов.
+			</p>
+			<p class="note modal-text">
+				Этот круг - упрощенный помошник для выбора цветов, но я рекомендую
+				воспользоваться более проработанными вариантами:
+			</p>
+			<ul class="other-options">
+				<li>
+					<a href="https://gradients.app/ru/newlegibility"
+						>Подбор своих оттенков</a
+					>
+				</li>
+				<li>
+					<a href="https://gradients.app/ru/legibility">Готовые варианты</a>
+				</li>
+			</ul>
 			<h3>Источники</h3>
 			<ul>
 				<li>

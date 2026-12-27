@@ -32,6 +32,10 @@
   margin: 1rem 0.5rem;
 }
 
+.other-options {
+  margin-bottom: 20px;
+}
+
 .modal li {
   list-style:disc;
 
@@ -40,6 +44,5 @@
 }
 
 .modal li a {
-  color: var(--accent);
   text-decoration: underline;
 }

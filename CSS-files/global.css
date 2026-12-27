@@ -12,20 +12,18 @@ html {
 }
 
 body {
-  transition: background 0.25s, color 0.25s;
-
   margin: 0 auto;
 
   font-family: sans-serif;
 }
 
 body:before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -2;
-    pointer-events: none;
-    background: radial-gradient(ellipse at 85% 12%, rgba(80, 153, 255, .17), transparent 30%), radial-gradient(ellipse at 12% 45%, rgba(172, 105, 255, .13), transparent 27%), radial-gradient(ellipse at 82% 83%, rgba(255, 135, 177, .12), transparent 25%);
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 85% 12%, rgba(80, 153, 255, .17), transparent 30%), radial-gradient(ellipse at 12% 45%, rgba(172, 105, 255, .13), transparent 27%), radial-gradient(ellipse at 82% 83%, rgba(255, 135, 177, .12), transparent 25%);
 }
 
 h1,

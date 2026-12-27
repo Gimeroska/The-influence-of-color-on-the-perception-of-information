@@ -1,0 +1,17 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 40px;
+  border-top: solid 1px var(--border-color);
+
+  inline-size: 100%;
+  block-size: 5rem;
+
+  background-color: var(--footer-background-color);
+}
+
+.github {
+  inline-size: 1.5rem;
+}

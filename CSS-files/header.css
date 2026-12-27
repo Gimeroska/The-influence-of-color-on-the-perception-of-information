@@ -17,12 +17,12 @@
   padding: 0 20px;
 
   display: grid;
-  grid-template-columns: min-content 2fr 1.2fr;
+  grid-template-columns: min-content 1fr auto;
   grid-template-rows: var(--header-block-size);
 }
 
 .image_logo {
-  height: 100%;
+  height: 85%;
 }
 
 .logo-link {
@@ -79,58 +79,4 @@
   gap: 15px;
 
   font-size: medium;
-}
-
-
-
-
-
-
-@media (width <= 700px) {
-  .image_logo {
-    block-size: 90%;
-  }
-
-  .navigation {
-    display: none;
-
-    position: absolute;
-    z-index: 2;
-
-    inline-size: 10rem;
-
-    padding: 15px 10px;
-
-    background: var(--nav-background-color);
-
-    top: calc(var(--header-block-size) + 10px);
-    right: 1%;
-  }
-
-  .nav_list {
-    flex-direction: column;
-    align-items: start;
-
-    gap: 15px;
-
-    font-size: medium;
-  }
-
-  .nav-open {
-    display: block;
-  }
-}
-
-@media (width < 365px) {
-  .button-about span {
-    display: none;
-  }
-
-  .buttons-block {
-    gap: 5px;
-  }
-
-  .button {
-    padding: 8px;
-  }
 }
